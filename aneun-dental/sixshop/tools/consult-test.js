@@ -57,6 +57,7 @@ const base = {
     await p.waitForTimeout(500);
     await shot('1-dock');
     const shownAfterHero = await p.$eval('.cta-dock', (el) => getComputedStyle(el).visibility);
+    const hiddenAdOk = await p.evaluate(async () => { const a = document.getElementById('adBanner'); a.style.display = 'none'; dispatchEvent(new Event('scroll')); await new Promise(r => setTimeout(r, 200)); const r = document.querySelector('.cta-dock').getBoundingClientRect(); a.style.display = ''; dispatchEvent(new Event('scroll')); await new Promise(r => setTimeout(r, 200)); return r.bottom <= innerHeight && r.top > 0; });
     const gapAboveAd = await p.evaluate(() => Math.round(document.getElementById('adBanner').getBoundingClientRect().top - document.querySelector('.cta-dock').getBoundingClientRect().bottom));
     const dock = await p.$eval('.cta-dock', (el) => { const r = el.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round); });
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth);
@@ -104,7 +105,7 @@ const base = {
     const reset = await p.evaluate(() => !document.querySelector('.booking-form').hidden && document.querySelector('#bk-name').value === '');
     // dialog fits viewport
     const fits = await p.$eval('#booking-dialog', (d) => { const r = d.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && r.top >= 0 && r.bottom <= innerHeight; });
-    results.push({ vp: vp.n, telLinks, naverLinks, awayTop, shownAfterHero, gapAboveAd, dock, overflow, kakaoHref, snack, collapsed, expanded, err1, err2, phoneVal, err3, posts, reset, fits, errors });
+    results.push({ vp: vp.n, hiddenAdOk, telLinks, naverLinks, awayTop, shownAfterHero, gapAboveAd, dock, overflow, kakaoHref, snack, collapsed, expanded, err1, err2, phoneVal, err3, posts, reset, fits, errors });
     await ctxB.close();
   }
   console.log(JSON.stringify(results, null, 1));

@@ -1,0 +1,65 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ef;--ink:#1b3048;--muted:#5d6b7c;--accent:#2c628e;--line:#dfe4ea;--soft:#eaf0f6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1000px;background:var(--bg);color:var(--ink);font-family:'Pretendard Variable',Pretendard,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.serif{font-family:'Noto Serif KR',serif}
+.eyebrow{font:600 15px/1 'Pretendard Variable';letter-spacing:4px;color:var(--accent)}
+.eyebrow:after{content:'';display:block;width:36px;height:2px;background:var(--accent);margin-top:16px}
+.center .eyebrow:after{margin:16px auto 0}
+h2{font:500 52px/1.38 'Noto Serif KR',serif;letter-spacing:-1.6px;margin-top:26px}
+h2 em{font-style:normal;color:var(--accent)}
+.lead{font-size:22px;line-height:1.7;color:var(--muted);margin-top:20px}
+.sec{padding:110px 80px}
+.center{text-align:center}
+/* devices */
+.laptop{position:relative}
+.laptop .screen{background:#11161d;border-radius:18px 18px 0 0;padding:14px 14px 0}
+.laptop .screen img{display:block;width:100%;border-radius:6px 6px 0 0}
+.laptop .base{height:18px;background:linear-gradient(#d9dde3,#b9bfc7);border-radius:0 0 14px 14px;margin:0 -40px;box-shadow:0 30px 60px #1b304826}
+.phone{background:#11161d;border-radius:44px;padding:12px;box-shadow:0 30px 60px #1b304833}
+.phone img{display:block;width:100%;border-radius:33px}
+.shadow{box-shadow:0 30px 70px #1b304824}
+.chip{display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;background:#fff;border:1px solid var(--line);font:600 18px/1 'Pretendard Variable';color:var(--ink)}
+.note{font-size:15px;color:#8a95a3;line-height:1.6}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stats>div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 32px;display:flex;flex-direction:column;gap:12px}
+.k{font-size:18px;color:var(--muted);font-weight:600}
+.v{font-size:40px;font-weight:700;letter-spacing:-1px}
+.v s{color:#a4adb8;font-weight:500;font-size:30px}
+.v b{color:var(--accent)}
+.d{font-size:17px;color:var(--muted);line-height:1.5}
+.list{margin-top:50px;background:var(--ink);color:#fff;border-radius:20px;padding:44px 44px 30px}
+.list h3{font-size:28px}
+.list ul{list-style:none;margin-top:20px}
+.list li{display:grid;grid-template-columns:140px 1fr;gap:10px;padding:16px 0;border-top:1px solid #ffffff22;font-size:19px;line-height:1.6;color:#d3dde8}
+.list li b{color:#fff}
+.closing{text-align:center;font-size:34px;margin-top:80px;letter-spacing:-1px}
+
+</style></head><body>
+<div class="sec center" style="padding-bottom:60px">
+  <div class="eyebrow">QUALITY</div>
+  <h2>만들고 끝내지 않고,<br><em>진단하고 고쳤습니다.</em></h2>
+  <p class="lead">홈페이지 진단 결과에서 나온 부족한 점을 하나씩 수정했습니다.</p>
+</div>
+<div class="sec" style="padding-top:0">
+  <div class="stats">
+    <div><span class="k">페이지 용량</span><span class="v"><s>6.0MB</s> → <b>0.7MB</b></span><span class="d">사진 압축·분리로 모바일 첫 화면을 가볍게</span></div>
+    <div><span class="k">모바일 본문 글자</span><span class="v"><s>12px</s> → <b>14px</b></span><span class="d">원장 약력 · 검사 설명 · 진료시간</span></div>
+    <div><span class="k">점검한 화면 폭</span><span class="v"><b>5종</b></span><span class="d">360 · 390 · 768 · 1024 · 1440px</span></div>
+    <div><span class="k">연락 경로</span><span class="v"><b>4가지</b></span><span class="d">전화 · 카카오톡 · 네이버 톡톡 · 예약 신청서</span></div>
+  </div>
+  <div class="list">
+    <h3>함께 챙긴 것</h3>
+    <ul>
+      <li><b>검색 노출</b>검색 결과 설명 문구 · 키워드 · 병원 정보(진료시간) 구조화 데이터</li>
+      <li><b>의료광고 문구</b>단정 · 비교 · 과장 표현 없이 설명하는 문장으로</li>
+      <li><b>접근성</b>버튼 높이 44px 이상, 키보드 이동, 움직임 줄이기 설정 대응</li>
+      <li><b>보안 연결</b>https 기본 적용, 예약 신청 시 경고 문구 없음</li>
+    </ul>
+  </div>
+  <p class="closing serif">병원의 말투가 보이는 홈페이지를 만듭니다.</p>
+</div></body></html>
